@@ -1,3 +1,5 @@
+Web app: https://github.com/Obitotobi1/statusgate-app (live: https://obitotobi1.github.io/statusgate-app/)
+
 # StatusGate
 
 An on-chain answer to **"are the services I depend on up right now?"**, written as a GenLayer Intelligent Contract.
